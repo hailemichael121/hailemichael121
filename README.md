@@ -1,16 +1,11 @@
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-  <tr>
-    <td align="left" valign="middle">
-      <h1 style="margin: 0; padding: 0;">Yihun Shekuri 👋</h1>
-    </td>
-    <td align="right" valign="middle" style="text-align: right;">
-      <a href="https://linkedin.com/in/hailemichael121/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-      <a href="https://github.com/hailemichael121"><img src="https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white" alt="GitHub"/></a>
-      <a href="https://t.me/Sholet1234"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram"/></a>
-      <a href="mailto:yihunaashe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
-    </td>
-  </tr>
-</table>
+# Hi, I'm Yihun Shekuri 👋
+
+<p align="right">
+  <a href="https://linkedin.com/in/hailemichael121/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/hailemichael121"><img src="https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://t.me/Sholet1234"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="mailto:yihunaashe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 **Full Stack Engineer** at **[Snapwre](http://snapwre.com/)**. I build full-stack solutions for financial services, startups, and private clients, from scalable web apps to mobile apps and beyond. I work across the entire stack — frontend, backend, mobile apps, AI systems. TypeScript, Python, and PHP when needed.
 
