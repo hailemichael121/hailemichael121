@@ -1,14 +1,12 @@
-<table width="100%">
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="left" valign="middle">
-      <h1>Hi, I'm Yihun Shekuri 👋</h1>
+      <h1 style="margin: 0; padding: 0;">Hi, I'm Yihun Shekuri 👋</h1>
     </td>
-    <td align="right" valign="middle">
+    <td align="right" valign="middle" style="text-align: right;">
       <a href="https://linkedin.com/in/hailemichael121/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
       <a href="https://github.com/hailemichael121"><img src="https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white" alt="GitHub"/></a>
-      <a href="https://x.com/hailemichael121"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="X"/></a>
       <a href="https://t.me/Sholet1234"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram"/></a>
-      <a href="https://instagram.com/haile_michael_121"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/></a>
       <a href="mailto:yihunaashe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
     </td>
   </tr>
