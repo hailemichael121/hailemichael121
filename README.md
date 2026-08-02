@@ -1,7 +1,7 @@
 <table width="100%" border="0" cellpadding="0" cellspacing="0">
   <tr>
     <td align="left" valign="middle">
-      <h1 style="margin: 0; padding: 0;">Hi, I'm Yihun Shekuri 👋</h1>
+      <h1 style="margin: 0; padding: 0;">Yihun Shekuri 👋</h1>
     </td>
     <td align="right" valign="middle" style="text-align: right;">
       <a href="https://linkedin.com/in/hailemichael121/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
