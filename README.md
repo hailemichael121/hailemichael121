@@ -1,4 +1,18 @@
-# Hi, I'm Yihun Shekuri
+<table width="100%">
+  <tr>
+    <td align="left" valign="middle">
+      <h1>Hi, I'm Yihun Shekuri 👋</h1>
+    </td>
+    <td align="right" valign="middle">
+      <a href="https://linkedin.com/in/hailemichael121/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+      <a href="https://github.com/hailemichael121"><img src="https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white" alt="GitHub"/></a>
+      <a href="https://x.com/hailemichael121"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="X"/></a>
+      <a href="https://t.me/Sholet1234"><img src="https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Telegram"/></a>
+      <a href="https://instagram.com/haile_michael_121"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram"/></a>
+      <a href="mailto:yihunaashe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+    </td>
+  </tr>
+</table>
 
 **Full Stack Engineer** at **[Snapwre](http://snapwre.com/)**. I build full-stack solutions for financial services, startups, and private clients, from scalable web apps to mobile apps and beyond. I work across the entire stack — frontend, backend, mobile apps, AI systems. TypeScript, Python, and PHP when needed.
 
@@ -29,15 +43,6 @@ I don't specialize in one layer. I ship products. Web apps, mobile apps, AI agen
 - [**Mezgebe Zema Ze Kdus Yared**](https://github.com/yabulala432/mezgebe_zema_releases) — Ethiopian Orthodox Tewahedo sacred music & chants mobile app
 
 More on [portfolio](https://yihun.netlify.app/)
-
-## Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hailemichael121/)
-[![GitHub](https://img.shields.io/badge/GitHub-12100E?logo=github&logoColor=white)](https://github.com/hailemichael121)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/hailemichael121)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/Sholet1234)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/haile_michael_121)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yihunaashe@gmail.com)
 
 ## Tech stack
 
