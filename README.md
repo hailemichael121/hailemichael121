@@ -7,9 +7,7 @@
   <a href="mailto:yihunaashe@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-**Full Stack Engineer** at **[Snapwre](http://snapwre.com/)**. I build full-stack solutions for financial services, startups, and private clients, from scalable web apps to mobile apps and beyond. I work across the entire stack — frontend, backend, mobile apps, AI systems. TypeScript, Python, and PHP when needed.
-
-I don't specialize in one layer. I ship products. Web apps, mobile apps, AI agents, infrastructure — I've built and deployed all of it. From database schema design to AI orchestration to App Store deployment, I own the full pipeline.
+**Full Stack Engineer** at **[Snapwre](http://snapwre.com/)**. I build  solutions for financial services, startups, and private clients, from scalable web apps to mobile apps and beyond. I work across frontend, backend, mobile apps and lately with AI systems.  I don't specialize in one layer. I ship products, Web apps, mobile apps, AI agents, infrastructure ... from nothing to a fully functional final product and also continuos maintenance. 
 
 ## About me
 
